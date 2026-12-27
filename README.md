@@ -12,42 +12,42 @@
 
 </div>
 
-## 🧑‍💻 About me
+## About me
 
 I'm an **Information Technology student at TGM** and passionate about coding. I like building things that solve a real problem, from web apps to small tools for my Linux desktop.
 
-## 🚀 Featured projects
+## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🔀 <a href="https://github.com/kenji015/OmaGit">OmaGit</a></h3>
+<h3><a href="https://github.com/kenji015/OmaGit">OmaGit</a></h3>
 <p>Switch GitHub accounts from the Omarchy bar, including git identity and SSH key.</p>
 <p><code>QML</code> <code>JavaScript</code> <code>Omarchy</code></p>
 </td>
 <td width="50%" valign="top">
-<h3>🧰 <a href="https://github.com/kenji015/omarchy-plugin-manager">omarchy-plugin-manager</a></h3>
+<h3><a href="https://github.com/kenji015/omarchy-plugin-manager">omarchy-plugin-manager</a></h3>
 <p>See, search, toggle and remove Omarchy shell plugins right from the bar.</p>
 <p><code>QML</code> <code>Omarchy</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🗃️ <a href="https://github.com/kenji015/github-nas-sync">github-nas-sync</a></h3>
+<h3><a href="https://github.com/kenji015/github-nas-sync">github-nas-sync</a></h3>
 <p>Automatically mirrors all GitHub repositories of an account to a local NAS.</p>
 <p><code>Python</code></p>
 </td>
 <td width="50%" valign="top">
-<h3>🔐 <a href="https://github.com/kenji015/WindowsAccesControl-WAC">WindowsAccesControl-WAC</a></h3>
+<h3><a href="https://github.com/kenji015/WindowsAccesControl-WAC">WindowsAccesControl-WAC</a></h3>
 <p>Windows login that requires a password <i>and</i> a specific access key, e.g. a USB stick.</p>
 <p><code>PowerShell</code></p>
 </td>
 </tr>
 </table>
 
-## 🧠 Tech stack
+## Tech stack
 
-### 💻 Languages
+### Languages
 
 <p>
   <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white">
@@ -63,11 +63,11 @@ I'm an **Information Technology student at TGM** and passionate about coding. I 
   <img alt="Markdown" src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white">
 </p>
 
-### 🧩 Frameworks
+### Frameworks
 
 <p>
   <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img alt="Tailwind CSS" src="https://custom-icon-badges.demolab.com/badge/Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
   <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white">
   <img alt="jQuery" src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white">
@@ -76,7 +76,7 @@ I'm an **Information Technology student at TGM** and passionate about coding. I 
   <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white">
 </p>
 
-### 🗄️ Databases
+### Databases
 
 <p>
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
@@ -84,7 +84,7 @@ I'm an **Information Technology student at TGM** and passionate about coding. I 
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white">
 </p>
 
-### 🐧 Systems
+### Systems
 
 <p>
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
@@ -96,7 +96,7 @@ I'm an **Information Technology student at TGM** and passionate about coding. I 
   <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
 </p>
 
-### 🛠️ Tools
+### Tools
 
 <p>
   <img alt="Git" src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white">
@@ -104,14 +104,14 @@ I'm an **Information Technology student at TGM** and passionate about coding. I 
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
   <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white">
-  <img alt="PhpStorm" src="https://img.shields.io/badge/PhpStorm-8A2BE2?style=flat-square&logo=phpstorm&logoColor=white">
-  <img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-21A366?style=flat-square&logo=pycharm&logoColor=white">
+  <img alt="PhpStorm" src="https://custom-icon-badges.demolab.com/badge/PhpStorm-8A2BE2?style=flat-square&logo=phpstorm&logoColor=white">
+  <img alt="PyCharm" src="https://custom-icon-badges.demolab.com/badge/PyCharm-21A366?style=flat-square&logo=pycharm&logoColor=white">
   <img alt="VS Code" src="https://custom-icon-badges.demolab.com/badge/VS%20Code-0078D7?style=flat-square&logo=vsc&logoColor=white">
-  <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-008678?style=flat-square&logo=androidstudio&logoColor=white">
+  <img alt="Android Studio" src="https://custom-icon-badges.demolab.com/badge/Android%20Studio-008678?style=flat-square&logo=androidstudio&logoColor=white">
   <img alt="Stack Overflow" src="https://img.shields.io/badge/Stack%20Overflow-FE7A16?style=flat-square&logo=stackoverflow&logoColor=white">
 </p>
 
-## 📊 GitHub activity
+## GitHub activity
 
 <div align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=kenji015&theme=tokyonight&hide_border=true">
@@ -119,7 +119,7 @@ I'm an **Information Technology student at TGM** and passionate about coding. I 
 
 <div align="center">
 
-**Let's connect and build something great!** 🤝
+**Let's connect and build something great!**
 
 <img alt="" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer">
 
